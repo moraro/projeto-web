@@ -1,4 +1,4 @@
-# Ambiente virtual
+# Ambiente virtual — nunca versionar
 venv/
 
 # Arquivos de cache do Python
@@ -8,7 +8,7 @@ __pycache__/
 # Configurações locais do VS Code
 .vscode/
 
-# Variáveis de ambiente sensíveis
+# Variáveis de ambiente sensíveis (senhas, chaves)
 .env
 
 src/
